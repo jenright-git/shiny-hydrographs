@@ -1,0 +1,12 @@
+# Keeps the GitHub Actions used by the workflows up to date. R packages are
+# not a Dependabot ecosystem; the weekly R-CMD-check run covers them.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      actions:
+        patterns:
+          - "*"
