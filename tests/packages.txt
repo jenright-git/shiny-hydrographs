@@ -1,0 +1,17 @@
+# Packages the app and its tests need. CI installs these; gRs comes from
+# GitHub (jenright-git/gRs), so it is installed separately.
+shiny
+bslib
+ggplot2
+patchwork
+dplyr
+colourpicker
+bsicons
+DT
+tibble
+openair
+writexl
+ragg
+testthat
+withr
+gRs
